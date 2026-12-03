@@ -14,7 +14,7 @@
 
 ## About Me
 
-Hey, I'm Brandon. I'm a senior studying Computer Science at Cornell, a first-generation college student, and a U.S. citizen.
+Hey, I'm Brandon. I'm a first-gen student studying CS at Cornell.
 
 At Cornell, I'm a machine learning engineer on Cornell University Unmanned Air Systems (CUAir), where I work on the autonomy side of our drones: real-time LiDAR obstacle avoidance, a reinforcement learning navigation agent, and computer vision models that spot small ground targets from the air. I was also a teaching assistant for CS 3410, Computer System Organization, where I built the autograders for a 300+ student course.
 

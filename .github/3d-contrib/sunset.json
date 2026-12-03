@@ -1,0 +1,20 @@
+{
+  "type": "normal",
+  "fileName": "profile-sunset.svg",
+  "backgroundColor": "#FFF8F2",
+  "foregroundColor": "#1C1410",
+  "strongColor": "#C2410C",
+  "weakColor": "#8B7B70",
+  "radarColor": "#C2410C",
+  "growingAnimation": true,
+  "contribColors": ["#F3E8E0", "#FFD8B5", "#FFA62B", "#FF6B35", "#C2410C"],
+  "darkMode": {
+    "type": "normal",
+    "backgroundColor": "#1C1410",
+    "foregroundColor": "#E9DCD3",
+    "strongColor": "#FF7A33",
+    "weakColor": "#A8988C",
+    "radarColor": "#FF7A33",
+    "contribColors": ["#2A1E17", "#7A2E0E", "#C2410C", "#FF6B35", "#FFA62B"]
+  }
+}
